@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BridgeLink - Doação via PIX</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BridgeLink - Hub de Links</title>
+    <link rel="icon" type="image/png" sizes="16x16"  href="/src/img/favicon.ico">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="/src/css/donate.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Doe via PIX ❤️</h1>
+        <p>Obrigado por apoiar nosso trabalho! Escaneie o QR Code abaixo ou copie nossa chave PIX.</p>
+
+        <!-- QR Code para doação -->
+    <div class="qr-code">
+        <img src="/src/img/donate.jpg" alt="QR Code PIX">
+    </div>
+        <div class="pix-info">
+            <p class="pix-key"><strong>Chave PIX:</strong> 00020126410014BR.GOV.BCB.PIX0119crippyton@gmail.com5204000053039865802BR5925WASHINGTON LUIS DA SILVA 6009SAO PAULO622605227HqTFtZYYAA0OrH8sWq9Wq6304065D</p>
+            <br>
+            <button id="copy-btn">Copiar Chave</button>
+            <br>
+        </div>
+    </div>
+
+    <br>
+    <br>
+     <!-- Botão de voltar -->
+     <a href="/index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+
+    <script>
+        document.getElementById('copy-btn').addEventListener('click', () => {
+            navigator.clipboard.writeText('00020126410014BR.GOV.BCB.PIX0119crippyton@gmail.com5204000053039865802BR5925WASHINGTON LUIS DA SILVA 6009SAO PAULO622605227HqTFtZYYAA0OrH8sWq9Wq6304065D');
+            alert('Chave PIX copiada!');
+        });
+    </script>
+</body>
+</html>

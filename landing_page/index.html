@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ project_name }} - Landing Page</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 100px 0; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+        .btn { display: inline-block; padding: 15px 30px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 50px; transition: transform 0.3s; }
+        .btn:hover { transform: translateY(-2px); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .features { padding: 80px 0; background: #f8f9fa; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 50px; }
+        .feature { text-align: center; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .feature h3 { color: #667eea; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>{{ project_name }}</h1>
+            <p>{{ project_description }}</p>
+            <a href="#" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+    
+    <section class="features">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 20px;">Recursos</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>Responsivo</h3>
+                    <p>Design adaptável para todos os dispositivos</p>
+                </div>
+                <div class="feature">
+                    <h3>Moderno</h3>
+                    <p>Interface limpa e contemporânea</p>
+                </div>
+                <div class="feature">
+                    <h3>Rápido</h3>
+                    <p>Carregamento otimizado para melhor performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
